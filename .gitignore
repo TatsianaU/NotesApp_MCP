@@ -1,0 +1,4 @@
+node_modules/
+.env
+.deleted_notes/
+note-*.txt
